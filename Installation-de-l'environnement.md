@@ -3,16 +3,20 @@
 ## Sommaire
 
  1. Prérequis
- 2. Sous Linux
-	2.1 Installation de qtCreator et qmake
-	2.2 Installation de Git
-	2.3 Installation de la SDL1.2 et de ses extensions
-	2.4 Récupération du code depuis le dépôt GitHub
- 3. Sous Windows
-	 3.1 Installation de qtCreator et qmake
-	 3.2 Installation de Git (Ligne de commande ou Interface Graphique)
-	 3.3 Installation de la SDL1.2 et de ses extensions
-	 3.4 Récupération du code depuis les dépôts
+ 
+### Sous Linux
+
+ 2. Installation de Qt Creator et qmake
+ 3. Installation de Git
+ 4. Installation de la SDL1.2 et de ses extensions
+ 5. Récupération du code depuis le dépôt GitHub
+
+### Sous Windows
+
+ 2. Installation de Qt Creator et qmake
+ 3. Installation de Git (Ligne de commande ou Interface Graphique)
+ 4. Installation de la SDL1.2 et de ses extensions
+ 5. Récupération du code depuis le dépôt GitHub
 
 ## Prérequis
 
@@ -20,7 +24,7 @@ Pour contribuer au projet vous aurez besoin de deux logiciels et d'une biblioth�
 
 Il vous faut donc :
 
-- qtCreator & qmake
+- Qt Creator & qmake
 - git
 
 Ainsi que la blibliothèque SDL dans sa version 1.2 avec les extensions SDL\_images et SDL\_TTF.
@@ -31,12 +35,12 @@ Ainsi que la blibliothèque SDL dans sa version 1.2 avec les extensions SDL\_ima
 
 Si vous êtes sur des machines de l'IUT, passez les étapes d'installations car les logiciels sont déjà présents. 
 
-### Installer qtCreator et qmake
+### Installer Qt Creator et qmake
 
 Ouvrez un terminal.
 Puis entrez et exécuter la ligne de commande suivante
 
-    apt-get install qtcreator qt5-qmake
+    sudo apt-get install qtcreator qt5-qmake
 
 Après un certain temps, la main du terminal vous reviendra : vous avez installé qtCreator et qmake
 
@@ -46,7 +50,7 @@ Le logiciel git est nécessaire pour récupérer le code depuis le dépôt avec 
 
 Ouvrez donc un terminal et entrez la ligne suivante
 
-    apt-get install git
+    sudo apt-get install git
 
 Voilà !
 
@@ -55,7 +59,7 @@ Voilà !
 Ouvrez un terminal.
 Puis entrez et exécutez la ligne de commande suivante
 
-    apt-get install libsdl1.2-dev libsdl-image1.2-dev libsdl-ttf2.0-dev
+    sudo apt-get install libsdl1.2-dev libsdl-image1.2-dev libsdl-ttf2.0-dev
 
 Bravo vous avez installez la SDL1.2 et ses extensions pour pourvoir compiler le jeu !
 
