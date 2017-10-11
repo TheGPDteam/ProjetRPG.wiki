@@ -29,8 +29,6 @@ Il vous faut donc :
 
 Ainsi que la blibliothèque SDL dans sa version 1.2 avec les extensions SDL\_images et SDL\_TTF.
 
-----------
-
 ## Sous Linux
 
 Si vous êtes sur des machines de l'IUT, passez les étapes d'installations car les logiciels sont déjà présents. 
