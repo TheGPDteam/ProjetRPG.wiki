@@ -2,7 +2,7 @@
  - Pour les nouveaux :
 	- [Comment installer et compiler le projet](https://github.com/TheGPDteam/ProjetRPG/wiki/Installation-de-l%27environnement)
 	- [Comment contribuer au projet](https://github.com/TheGPDteam/ProjetRPG/wiki/Contribuer-au-projet)
-	- [Conventions de nommage](#)
+	- [Conventions de notation](https://github.com/TheGPDteam/ProjetRPG/wiki/Convention-de-notation)
 	- [Participer au projet hors du cadre Option Innovation](#)
  - Le projet
 	- [Le jeu et son histoire](#)

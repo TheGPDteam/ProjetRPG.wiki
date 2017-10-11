@@ -10,7 +10,7 @@ Il y a encore beaucoup à rédiger, si vous souhaiter donner un coup de main env
 
 Avant de modifier du code, il est important de lire les conventions de notation qui sont utilisées sur le projet afin de garder le code le plus homogène possible.
 
-[Lien vers l'article sur les conventions de notation](#)
+[Lien vers l'article sur les conventions de notation](https://github.com/TheGPDteam/ProjetRPG/wiki/Convention-de-notation)
 
 Pour bien voir l'ensemble du code et la vision eu lors de la conception du logiciel, la partie [Conception logicielle et implémentations](#) peut aider.
 
