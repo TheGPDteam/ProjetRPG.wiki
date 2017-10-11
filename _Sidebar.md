@@ -4,9 +4,11 @@
 	- [Comment contribuer au projet](https://github.com/TheGPDteam/ProjetRPG/wiki/Contribuer-au-projet)
 	- [Conventions de nommage](#)
 	- [Participer au projet hors du cadre Option Innovation](#)
- - Documentation sur le projet
-	 - Document de GameDesign simplifié
-	 - Diagramme de classe (sans la vue)
-	 - Diagramme de classe (uniquement la vue)
+ - Le projet
+	- [Le jeu et son histoire](#)
+	- [L'ambiance sonore et visuelle](#)
+	- [Conception logicielle et implémentations](#) 
+	- [La SDL dans le projet](#)
+ - [Liste des documents du projet](#)
  - Ressources externes
-	 - [Tableau de bord (Trello)](#)
+	- [Tableau de bord (Trello)](#)
