@@ -14,7 +14,7 @@ Avant de modifier du code, il est important de lire les conventions de notation 
 
 Pour bien voir l'ensemble du code et la vision eu lors de la conception du logiciel, la partie [Conception logicielle et implémentations](#) peut aider.
 
-Sur les choix plus orientés jouabilité, narration et ambiance visuelle, il faut voir les pages sur [Le jeu et son histoire](#) et [L'ambiance sonore et visuelle](#)
+Sur les choix plus orientés jouabilité, narration et ambiance visuelle, il faut voir les pages sur [Le jeu et son histoire](https://github.com/TheGPDteam/ProjetRPG/wiki/Le-jeu-et-son-histoire) et [L'ambiance sonore et visuelle](#)
 
 ## Choix à faire
 
