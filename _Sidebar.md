@@ -5,7 +5,7 @@
 	- [Conventions de notation](https://github.com/TheGPDteam/ProjetRPG/wiki/Convention-de-notation)
 	- [Participer au projet hors du cadre Option Innovation](#)
  - Le projet
-	- [Le jeu et son histoire](https://github.com/TheGPDteam/ProjetRPG/wiki/Le_jeu_et_son_histoire)
+	- [Le jeu et son histoire](https://github.com/TheGPDteam/ProjetRPG/wiki/Le-jeu-et-son-histoire)
 	- [L'ambiance sonore et visuelle](#)
 	- [Conception logicielle et implémentations](#) 
 	- [La SDL dans le projet](#)
