@@ -28,4 +28,37 @@ Développeurs :
 
 ## La deuxième année : Une équipe plus étoffée pour finir le projet ? 
 
-Cette deuxième année commence avec une équipe de dix-sept personnes contre huit l'année passée, ce qui montre un certain engouement et nous amène à avoir pour objectif de terminer le projet selon le cahier des charges simplifié que nous avons fait. Il y aura donc une suite à ce projet, sauf si l'équipe de cette année démontre une performance que n'attendent pas les personnes qui gèrent le projet.
+Cette deuxième année commence avec une équipe de dix-sept personnes contre huit l'année passée, ce qui montre un certain engouement et nous amène à avoir pour objectif de terminer le projet selon le cahier des charges simplifié que nous avons fait. De plus, nous avons des personnes venant de plusieurs formations, puisque nous avons des étudiants de 
+* DUT Informatique, première année
+* DUT Informatique, deuxième année 
+* DUT Informatique, années spéciale
+* Licence professionnelle DAWIN
+* Licence professionnelle DAGPI
+* Licence MIAGE
+* Licence Informatique
+
+Il y aura donc certainement une suite à ce projet, sauf si l'équipe de cette année démontre une performance que n'attendent pas les personnes qui sont en charge de sa gestion.
+
+Professeur référent : 
+* Romain BOURQUI
+
+Tuteurs : 
+* Mathieu LEOTHAUD
+* Florent VAIN
+
+Développeurs : 
+
+* Regnies Anthony 
+* Casanova Aurelie 
+* Rousserie Baptiste 
+* Lerouge Antonin
+* Moldovean Arina 
+* Senac Baptiste 
+* Lacoste Dorian 
+* Calvi Line 
+* Peruzzetto Enzo 
+* Chourouq Sarah 
+* Villa Orson 
+* Lesne	Nathan 
+* Owczarek Romain 
+* Pardo	Marius
