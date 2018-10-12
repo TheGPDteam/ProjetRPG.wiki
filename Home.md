@@ -4,7 +4,7 @@ Ce wiki sert à centraliser les infos et tuto fait autour du Projet RPG.
 
 Pour vous déplacer utilisez le menu latéral de navigation.
 
-Il y a encore beaucoup à rédiger, si vous souhaitez donner un coup de main, envoyez un mail à <florent.vain@etu.u-bordeaux.fr>, votre aide est la bienvenue !
+Il y a encore beaucoup à rédiger, si vous souhaitez donner un coup de main, envoyez un mail à <mathieu.leothaud@etu.u-bordeaux.fr>, votre aide est la bienvenue !
 
 ## Pages à lire
 
